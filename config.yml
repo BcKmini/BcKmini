@@ -55,6 +55,20 @@ projects:
     arm: 0
     description: "Algorithm problem solving with Python."
 
+oss_contributions:
+  title: "Open Source Contributions"
+  max_display: 6
+  # 팀/학교 프로젝트는 빼고, 업스트림 오픈소스만 적어주세요.
+  repos:
+    - repo: "kubernetes/website"
+      label: "Korean localization (sig-docs-ko)"
+    - repo: "PyTorchKR/tutorials-kr"
+      label: "PyTorch tutorials Korean translation"
+    - repo: "infra-cloud-kr/openstack-kubernetes"
+      label: "OpenStack on Kubernetes"
+    - repo: "kubernetes-sigs/contributor-playground"
+      label: "Kubernetes contributor onboarding"
+
 theme:
   void: "#0D1117"
   nebula: "#130800"

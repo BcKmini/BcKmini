@@ -2,6 +2,7 @@
 
 from generator.templates import (
     activity_graph,
+    oss_contributions,
     galaxy_header,
     stats_card,
     tech_stack,
@@ -45,3 +46,6 @@ class SVGBuilder:
 
     def render_activity_graph(self, calendar: list) -> str:
         return activity_graph.generate(config=self.config, calendar=calendar)
+
+    def render_oss_contributions(self, contributions: list) -> str:
+        return oss_contributions.generate(config=self.config, contributions=contributions)

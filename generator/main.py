@@ -67,6 +67,22 @@ def generate_velog_cards(config: dict, builder: SVGBuilder, output_dir: str) -> 
         logger.info("Wrote %s", path)
 
 
+def generate_oss_card(config: dict, api: GitHubAPI, builder: SVGBuilder, output_dir: str) -> None:
+    """oss_contributions.repos가 설정되어 있으면 오픈소스 기여 카드를 생성한다."""
+    oss_repos = (config.get("oss_contributions") or {}).get("repos")
+    if not oss_repos:
+        return
+    logger.info("Fetching OSS contributions for %d repos...", len(oss_repos))
+    contributions = api.fetch_oss_contributions(oss_repos)
+    if not any(c["prs"] for c in contributions):
+        logger.warning("No merged PRs found (API 실패 가능). Keeping previous oss-contributions.svg.")
+        return
+    path = os.path.join(output_dir, "oss-contributions.svg")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(builder.render_oss_contributions(contributions))
+    logger.info("Wrote %s", path)
+
+
 def generate(args):
     logging.basicConfig(
         level=logging.INFO,
@@ -140,6 +156,7 @@ def generate(args):
         except (requests.exceptions.RequestException, ValueError, KeyError) as e:
             logger.warning("Could not fetch contribution calendar (%s). Keeping previous activity-graph.svg.", e)
 
+        generate_oss_card(config, api, builder, output_dir)
         generate_velog_cards(config, builder, output_dir)
 
     logger.info("Done!")

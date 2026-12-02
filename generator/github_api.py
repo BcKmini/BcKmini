@@ -146,6 +146,38 @@ class GitHubAPI:
         calendar.sort(key=lambda d: d["date"])
         return calendar[-days:]
 
+    def fetch_oss_contributions(self, repos: list) -> list:
+        """Merged PR count, last merge date and star count for each configured repo.
+
+        `repos` is the `oss_contributions.repos` list from config.yml. Repos
+        whose lookup fails are kept with count 0 so the card layout stays stable.
+        """
+        results = []
+        for entry in repos:
+            full_name = entry["repo"]
+            item = {"repo": full_name, "label": entry.get("label", ""), "prs": 0, "last_merged": "", "stars": 0}
+            try:
+                resp = self._request(
+                    "GET",
+                    f"{self.REST_URL}/search/issues",
+                    params={"q": f"repo:{full_name} author:{self.username} type:pr is:merged", "sort": "created", "order": "desc", "per_page": 100},
+                )
+                if resp.status_code == 200:
+                    data = resp.json()
+                    item["prs"] = data.get("total_count", 0)
+                    dates = [i.get("closed_at") or "" for i in data.get("items", [])]
+                    item["last_merged"] = max(dates)[:10] if dates else ""
+                else:
+                    logger.warning("Search API returned %d for %s", resp.status_code, full_name)
+                repo_resp = self._request("GET", f"{self.REST_URL}/repos/{full_name}")
+                if repo_resp.status_code == 200:
+                    item["stars"] = repo_resp.json().get("stargazers_count", 0)
+            except requests.exceptions.RequestException as e:
+                logger.warning("OSS contribution lookup failed for %s: %s", full_name, e)
+            results.append(item)
+        results.sort(key=lambda r: (-r["prs"], r["repo"].lower()))
+        return results
+
     def _paginate_repos(self):
         page = 1
         while True:

@@ -76,6 +76,19 @@ def validate_config(config: dict) -> dict:
         if not velog_cfg.get("username"):
             raise ConfigError("'velog.username' is required when the 'velog' section is present.")
 
+    oss_cfg = config.get("oss_contributions")
+    if oss_cfg is not None:
+        if not isinstance(oss_cfg, dict):
+            raise ConfigError("'oss_contributions' must be a mapping.")
+        oss_repos = oss_cfg.get("repos", [])
+        if not isinstance(oss_repos, list) or not oss_repos:
+            raise ConfigError("'oss_contributions.repos' must be a non-empty list.")
+        for i, entry in enumerate(oss_repos):
+            if isinstance(entry, str):
+                oss_repos[i] = entry = {"repo": entry}
+            if not isinstance(entry, dict) or "/" not in str(entry.get("repo", "")):
+                raise ConfigError(f"oss_contributions.repos[{i}].repo must look like 'owner/name'.")
+
     config["theme"] = resolve_theme(user_theme)
 
     config["profile"].setdefault("tagline", "")
