@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="40" viewBox="0 0 232 40">
+  <title>CNCF Contributor Card</title>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FF4500"/><stop offset="1" stop-color="#FF8C00"/></linearGradient>
+    <clipPath id="c"><rect width="232" height="40" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="232" height="40" fill="#0D1117"/>
+    <rect width="92" height="40" fill="url(#g)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="231" height="39" rx="9.5" fill="none" stroke="#FF4500" stroke-opacity="0.55"/>
+  <g transform="translate(14,11) scale(0.75)"><path fill="#ffffff" d="M0 0v24h24V0H8.004Zm3.431 3.431h4.544l.029.023 4.544 4.544h3.03l-4.572-4.567h9.569v9.563l-.789-.782-3.784-3.79v3.03l2.271 2.272 2.272 2.272.029.03v4.543h-4.55l-.023-.023-2.272-2.278-2.272-2.272H8.427l3.785 3.79.782.783H3.43v-9.563l4.573 4.567v-3.031l-4.55-4.544-.023-.023Z"/></g>
+  <text x="40" y="25" fill="#ffffff" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" font-weight="700" letter-spacing="0.5">CNCF</text>
+  <text x="106" y="25" fill="#ffffff" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" font-weight="600">Contributor</text>
+  <g transform="translate(205,14)" fill="none" stroke="#FF8C00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10 10 2M4 2h6v6"/></g>
+</svg>

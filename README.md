@@ -16,7 +16,7 @@
 
 <!-- ======================= GITHUB ANALYTICS ======================= -->
 
-# <img src="https://techstack-generator.vercel.app/github-icon.svg" width="40"/> GitHub Analytics
+# <img src="assets/icons/github.svg" width="36" align="top"/> GitHub Analytics
 
 <br>
 
@@ -51,8 +51,10 @@
     <img width="98%"
       src="https://raw.githubusercontent.com/BcKmini/BcKmini/main/assets/generated/oss-contributions.svg"/>
   </a>
-  <br>
-  <sub><a href="https://contribcard.cncf.io/BcKmini">View my CNCF Contributor Card →</a></sub>
+  <br><br>
+  <a href="https://contribcard.cncf.io/BcKmini">
+    <img src="assets/badges/cncf-contributor.svg" height="36" alt="CNCF Contributor Card"/>
+  </a>
 </div>
 
 ---
