@@ -47,14 +47,12 @@
 <br>
 
 <div align="center">
-  <img width="98%"
-    src="https://raw.githubusercontent.com/BcKmini/BcKmini/main/assets/generated/oss-contributions.svg"/>
-</div>
-
-<div align="center">
   <a href="https://contribcard.cncf.io/BcKmini">
-    <img src="https://img.shields.io/badge/CNCF-Contributor_Card-FF4500?style=for-the-badge&logo=cncf&logoColor=white"/>
+    <img width="98%"
+      src="https://raw.githubusercontent.com/BcKmini/BcKmini/main/assets/generated/oss-contributions.svg"/>
   </a>
+  <br>
+  <sub><a href="https://contribcard.cncf.io/BcKmini">View my CNCF Contributor Card →</a></sub>
 </div>
 
 ---
