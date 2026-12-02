@@ -67,6 +67,21 @@ def generate_velog_cards(config: dict, builder: SVGBuilder, output_dir: str) -> 
         logger.info("Wrote %s", path)
 
 
+def generate_project_cards(config: dict, api: GitHubAPI, builder: SVGBuilder, output_dir: str) -> None:
+    """config.yml의 projects마다 project-<repo>.svg 카드를 생성한다."""
+    from generator.templates.featured_project import slug
+
+    for project in config.get("projects", []):
+        info = api.fetch_repo_info(project["repo"])
+        path = os.path.join(output_dir, f"project-{slug(project['repo'])}.svg")
+        if info is None and os.path.exists(path):
+            logger.warning("Keeping previous %s", path)
+            continue
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(builder.render_featured_project(project, info))
+        logger.info("Wrote %s", path)
+
+
 def generate_oss_card(config: dict, api: GitHubAPI, builder: SVGBuilder, output_dir: str) -> None:
     """oss_contributions.repos가 설정되어 있으면 오픈소스 기여 카드를 생성한다."""
     oss_repos = (config.get("oss_contributions") or {}).get("repos")
@@ -156,6 +171,7 @@ def generate(args):
         except (requests.exceptions.RequestException, ValueError, KeyError) as e:
             logger.warning("Could not fetch contribution calendar (%s). Keeping previous activity-graph.svg.", e)
 
+        generate_project_cards(config, api, builder, output_dir)
         generate_oss_card(config, api, builder, output_dir)
         generate_velog_cards(config, builder, output_dir)
 

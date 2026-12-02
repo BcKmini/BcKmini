@@ -2,6 +2,7 @@
 
 from generator.templates import (
     activity_graph,
+    featured_project,
     oss_contributions,
     galaxy_header,
     stats_card,
@@ -49,3 +50,6 @@ class SVGBuilder:
 
     def render_oss_contributions(self, contributions: list) -> str:
         return oss_contributions.generate(config=self.config, contributions=contributions)
+
+    def render_featured_project(self, project: dict, repo_info: dict | None) -> str:
+        return featured_project.generate(config=self.config, project=project, repo_info=repo_info)
