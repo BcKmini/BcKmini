@@ -29,28 +29,36 @@
 <rect x="430" y="98.0" width="230.0" height="8" rx="4" fill="url(#oss-bar)"/>
 <g transform="translate(674,95.0) scale(0.85)" class="icon"><path d="M5 3.254V3.25v.005a.75.75 0 1 1 0-.005zm6.5 8a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zM5 12.75a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zm-1.5.75a1.5 1.5 0 1 0 1.5 1.5v-8.5a1.5 1.5 0 1 0-1.5-1.5v8.5a1.5 1.5 0 0 0 0 0zm8.5-2.5a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 1 0 3 0v-3.133l.025-.05A3.252 3.252 0 0 0 11 5.25V3.5h1.25a.75.75 0 0 0 .53-1.28l-2-2a.75.75 0 0 0-1.06 0l-2 2A.75.75 0 0 0 8.25 3.5H9.5v1.75a1.75 1.75 0 0 0 1.75 1.75h.244a1.75 1.75 0 0 1 1.006.319V11a1.5 1.5 0 0 0-1.5-1.5z"/></g>
 <text x="690" y="106.0" class="repo" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">8</text>
+<g transform="translate(774,95.0) scale(0.85)" fill="#FF8C00"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/></g>
+<text x="836" y="106.0" text-anchor="end" class="sub" font-family="'JetBrains Mono', monospace" font-size="11">5.4k</text>
 <circle cx="38" cy="154.0" r="14" fill="#FF4500" fill-opacity="0.15" stroke="#FF4500" stroke-opacity="0.5"/>
-<text x="38" y="158.5" text-anchor="middle" fill="#FF4500" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">P</text>
-<text x="64" y="151.0" font-family="'JetBrains Mono', monospace" font-size="13"><tspan class="owner">PyTorchKR/</tspan><tspan class="repo" font-weight="700">tutorials-kr</tspan></text>
-<text x="64" y="167.0" class="sub" font-family="'JetBrains Mono', monospace" font-size="10.5">PyTorch tutorials Korean translation</text>
+<text x="38" y="158.5" text-anchor="middle" fill="#FF4500" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">I</text>
+<text x="64" y="151.0" font-family="'JetBrains Mono', monospace" font-size="13"><tspan class="owner">infra-cloud-kr/</tspan><tspan class="repo" font-weight="700">openstack-kubernetes</tspan></text>
+<text x="64" y="167.0" class="sub" font-family="'JetBrains Mono', monospace" font-size="10.5">OpenStack on Kubernetes</text>
 <rect class="track" x="430" y="150.0" width="230" height="8" rx="4"/>
 <rect x="430" y="150.0" width="28.8" height="8" rx="4" fill="url(#oss-bar)"/>
 <g transform="translate(674,147.0) scale(0.85)" class="icon"><path d="M5 3.254V3.25v.005a.75.75 0 1 1 0-.005zm6.5 8a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zM5 12.75a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zm-1.5.75a1.5 1.5 0 1 0 1.5 1.5v-8.5a1.5 1.5 0 1 0-1.5-1.5v8.5a1.5 1.5 0 0 0 0 0zm8.5-2.5a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 1 0 3 0v-3.133l.025-.05A3.252 3.252 0 0 0 11 5.25V3.5h1.25a.75.75 0 0 0 .53-1.28l-2-2a.75.75 0 0 0-1.06 0l-2 2A.75.75 0 0 0 8.25 3.5H9.5v1.75a1.75 1.75 0 0 0 1.75 1.75h.244a1.75 1.75 0 0 1 1.006.319V11a1.5 1.5 0 0 0-1.5-1.5z"/></g>
 <text x="690" y="158.0" class="repo" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">1</text>
+<g transform="translate(774,147.0) scale(0.85)" fill="#FF8C00"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/></g>
+<text x="836" y="158.0" text-anchor="end" class="sub" font-family="'JetBrains Mono', monospace" font-size="11">6</text>
 <circle cx="38" cy="206.0" r="14" fill="#FF4500" fill-opacity="0.15" stroke="#FF4500" stroke-opacity="0.5"/>
-<text x="38" y="210.5" text-anchor="middle" fill="#FF4500" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">I</text>
-<text x="64" y="203.0" font-family="'JetBrains Mono', monospace" font-size="13"><tspan class="owner">infra-cloud-kr/</tspan><tspan class="repo" font-weight="700">openstack-kubernetes</tspan></text>
-<text x="64" y="219.0" class="sub" font-family="'JetBrains Mono', monospace" font-size="10.5">OpenStack on Kubernetes</text>
+<text x="38" y="210.5" text-anchor="middle" fill="#FF4500" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">K</text>
+<text x="64" y="203.0" font-family="'JetBrains Mono', monospace" font-size="13"><tspan class="owner">kubernetes-sigs/</tspan><tspan class="repo" font-weight="700">contributor-playground</tspan></text>
+<text x="64" y="219.0" class="sub" font-family="'JetBrains Mono', monospace" font-size="10.5">Kubernetes contributor onboarding</text>
 <rect class="track" x="430" y="202.0" width="230" height="8" rx="4"/>
 <rect x="430" y="202.0" width="28.8" height="8" rx="4" fill="url(#oss-bar)"/>
 <g transform="translate(674,199.0) scale(0.85)" class="icon"><path d="M5 3.254V3.25v.005a.75.75 0 1 1 0-.005zm6.5 8a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zM5 12.75a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zm-1.5.75a1.5 1.5 0 1 0 1.5 1.5v-8.5a1.5 1.5 0 1 0-1.5-1.5v8.5a1.5 1.5 0 0 0 0 0zm8.5-2.5a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 1 0 3 0v-3.133l.025-.05A3.252 3.252 0 0 0 11 5.25V3.5h1.25a.75.75 0 0 0 .53-1.28l-2-2a.75.75 0 0 0-1.06 0l-2 2A.75.75 0 0 0 8.25 3.5H9.5v1.75a1.75 1.75 0 0 0 1.75 1.75h.244a1.75 1.75 0 0 1 1.006.319V11a1.5 1.5 0 0 0-1.5-1.5z"/></g>
 <text x="690" y="210.0" class="repo" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">1</text>
+<g transform="translate(774,199.0) scale(0.85)" fill="#FF8C00"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/></g>
+<text x="836" y="210.0" text-anchor="end" class="sub" font-family="'JetBrains Mono', monospace" font-size="11">298</text>
 <circle cx="38" cy="258.0" r="14" fill="#FF4500" fill-opacity="0.15" stroke="#FF4500" stroke-opacity="0.5"/>
-<text x="38" y="262.5" text-anchor="middle" fill="#FF4500" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">K</text>
-<text x="64" y="255.0" font-family="'JetBrains Mono', monospace" font-size="13"><tspan class="owner">kubernetes-sigs/</tspan><tspan class="repo" font-weight="700">contributor-playground</tspan></text>
-<text x="64" y="271.0" class="sub" font-family="'JetBrains Mono', monospace" font-size="10.5">Kubernetes contributor onboarding</text>
+<text x="38" y="262.5" text-anchor="middle" fill="#FF4500" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">P</text>
+<text x="64" y="255.0" font-family="'JetBrains Mono', monospace" font-size="13"><tspan class="owner">PyTorchKR/</tspan><tspan class="repo" font-weight="700">tutorials-kr</tspan></text>
+<text x="64" y="271.0" class="sub" font-family="'JetBrains Mono', monospace" font-size="10.5">PyTorch tutorials Korean translation</text>
 <rect class="track" x="430" y="254.0" width="230" height="8" rx="4"/>
 <rect x="430" y="254.0" width="28.8" height="8" rx="4" fill="url(#oss-bar)"/>
 <g transform="translate(674,251.0) scale(0.85)" class="icon"><path d="M5 3.254V3.25v.005a.75.75 0 1 1 0-.005zm6.5 8a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zM5 12.75a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zm-1.5.75a1.5 1.5 0 1 0 1.5 1.5v-8.5a1.5 1.5 0 1 0-1.5-1.5v8.5a1.5 1.5 0 0 0 0 0zm8.5-2.5a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 1 0 3 0v-3.133l.025-.05A3.252 3.252 0 0 0 11 5.25V3.5h1.25a.75.75 0 0 0 .53-1.28l-2-2a.75.75 0 0 0-1.06 0l-2 2A.75.75 0 0 0 8.25 3.5H9.5v1.75a1.75 1.75 0 0 0 1.75 1.75h.244a1.75 1.75 0 0 1 1.006.319V11a1.5 1.5 0 0 0-1.5-1.5z"/></g>
 <text x="690" y="262.0" class="repo" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">1</text>
+<g transform="translate(774,251.0) scale(0.85)" fill="#FF8C00"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/></g>
+<text x="836" y="262.0" text-anchor="end" class="sub" font-family="'JetBrains Mono', monospace" font-size="11">376</text>
 </svg>
