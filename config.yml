@@ -102,6 +102,8 @@ languages:
     - "CSS"
     - "Shell"
     - "Makefile"
+    - "Hack"
+    - "PowerShell"
   max_display: 8
   # 노트 저장소처럼 내 코드가 아닌 파일이 많은 레포는 언어 통계에서 제외
   exclude_repos:
