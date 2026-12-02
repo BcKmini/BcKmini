@@ -143,7 +143,7 @@ def generate(args):
 
         logger.info("Fetching languages...")
         try:
-            languages = api.fetch_languages()
+            languages = api.fetch_languages(config["languages"].get("exclude_repos", []))
         except (requests.exceptions.RequestException, ValueError, KeyError) as e:
             logger.warning("Could not fetch languages (%s). Using defaults.", e)
             languages = {}

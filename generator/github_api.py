@@ -219,11 +219,12 @@ class GitHubAPI:
             logger.warning("Search API failed for '%s': %s", query, e)
         return 0
 
-    def fetch_languages(self) -> dict:
+    def fetch_languages(self, exclude_repos: list | None = None) -> dict:
+        skip = {r.split("/")[-1].lower() for r in (exclude_repos or [])}
         languages = {}
         for repos in self._paginate_repos():
             for repo in repos:
-                if repo.get("fork"):
+                if repo.get("fork") or repo.get("name", "").lower() in skip:
                     continue
                 try:
                     lang_resp = self._request("GET", repo["languages_url"])
