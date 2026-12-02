@@ -146,24 +146,6 @@ class GitHubAPI:
         calendar.sort(key=lambda d: d["date"])
         return calendar[-days:]
 
-    def fetch_repo_info(self, full_name: str) -> dict | None:
-        """Description, language, stars and topics for one repo (None if unreadable)."""
-        try:
-            resp = self._request("GET", f"{self.REST_URL}/repos/{full_name}")
-        except requests.exceptions.RequestException as e:
-            logger.warning("Repo lookup failed for %s: %s", full_name, e)
-            return None
-        if resp.status_code != 200:
-            logger.warning("Repo lookup for %s returned HTTP %d", full_name, resp.status_code)
-            return None
-        d = resp.json()
-        return {
-            "description": d.get("description") or "",
-            "language": d.get("language") or "",
-            "stars": d.get("stargazers_count", 0),
-            "topics": d.get("topics") or [],
-        }
-
     def fetch_oss_contributions(self, repos: list) -> list:
         """Merged PR count, last merge date and star count for each configured repo.
 
@@ -219,12 +201,11 @@ class GitHubAPI:
             logger.warning("Search API failed for '%s': %s", query, e)
         return 0
 
-    def fetch_languages(self, exclude_repos: list | None = None) -> dict:
-        skip = {r.split("/")[-1].lower() for r in (exclude_repos or [])}
+    def fetch_languages(self) -> dict:
         languages = {}
         for repos in self._paginate_repos():
             for repo in repos:
-                if repo.get("fork") or repo.get("name", "").lower() in skip:
+                if repo.get("fork"):
                     continue
                 try:
                     lang_resp = self._request("GET", repo["languages_url"])

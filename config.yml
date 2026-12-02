@@ -16,51 +16,44 @@ velog:
   username: "mi_nini"
 
 galaxy_arms:
-  - name: "Cloud Native"
-    color: "synapse_cyan"
-    items:
-      - "Kubernetes"
-      - "ArgoCD"
-      - "Terraform"
-      - "Prometheus"
-      - "Docker"
-      - "GitHub Actions"
   - name: "AI Engineering"
-    color: "dendrite_violet"
+    color: "synapse_cyan"
     items:
       - "Python"
       - "PyTorch"
-      - "OpenCV"
       - "LangChain"
       - "Claude API"
+      - "OpenCV"
   - name: "Web & Backend"
-    color: "axon_amber"
+    color: "dendrite_violet"
     items:
       - "FastAPI"
       - "TypeScript"
-      - "Vue"
       - "Node.js"
+      - "JavaScript"
       - "PHP"
+  - name: "DevOps & Tools"
+    color: "axon_amber"
+    items:
+      - "Docker"
+      - "AWS"
+      - "GitHub Actions"
+      - "Linux"
+      - "Git"
 
-# Featured Projects 카드 (공개 레포만 — 비공개 레포는 Actions 토큰으로 읽을 수 없어요)
-# arm: 위 galaxy_arms 인덱스 → 카드 포인트 색상 / tags: 카드 하단 칩
 projects:
-  - repo: "BcKmini/claude-code-use"
-    arm: 1
-    description: "Claude Code multi-agent kit: 11 specialized agents + 8 productivity tools."
-    tags: ["Claude Code", "Multi-agent", "Rust"]
-  - repo: "BcKmini/velog-readme-stats"
+  - repo: "BcKmini/Claudecode-Agent"
     arm: 0
-    description: "Velog blog stats as SVG cards: 7 card types, 12 themes, runs as a GitHub Action."
-    tags: ["GitHub Action", "SVG", "Automation"]
-  - repo: "BcKmini/BcKmini"
+    description: "A Claude Code enhancement kit with multi-agent support."
+  - repo: "BcKmini/CCTV_Timeline"
     arm: 0
-    description: "The generator behind this profile: GitHub + Velog APIs to SVG, refreshed every 4h."
-    tags: ["Python", "GitHub Actions", "SVG"]
-  - repo: "BcKmini/BcKmini.github.io"
+    description: "Video timeline detection service using computer vision."
+  - repo: "BcKmini/Collection-bird"
     arm: 2
-    description: "Personal portfolio site built with Vue 3 and Vite."
-    tags: ["Vue 3", "Vite", "Portfolio"]
+    description: "Wildlife data collection service."
+  - repo: "BcKmini/Python_Algorithm"
+    arm: 0
+    description: "Algorithm problem solving with Python."
 
 oss_contributions:
   title: "Open Source Contributions"
@@ -82,7 +75,7 @@ theme:
   star_dust: "#3d1500"
   synapse_cyan: "#FF4500"
   dendrite_violet: "#FF8C00"
-  axon_amber: "#FFB347"
+  axon_amber: "#8B0000"
   text_bright: "#ffffff"
   text_dim: "#d4a0a0"
   text_faint: "#8b6060"
@@ -97,14 +90,8 @@ stats:
 
 languages:
   exclude:
-    - "Jupyter Notebook"
     - "HTML"
     - "CSS"
     - "Shell"
     - "Makefile"
-    - "Hack"
-    - "PowerShell"
   max_display: 8
-  # 노트 저장소처럼 내 코드가 아닌 파일이 많은 레포는 언어 통계에서 제외
-  exclude_repos:
-    - "Obsidian-Publish"
