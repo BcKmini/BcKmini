@@ -97,8 +97,8 @@ def generate(config: dict, contributions: list) -> str:
         parts.append(f'<g transform="translate({bar_x+bar_w+14},{cy-7:.1f}) scale(0.85)" class="icon">{PR_ICON}</g>')
         parts.append(f'<text x="{bar_x+bar_w+30}" y="{cy+4:.1f}" class="repo" {FONT} font-size="12" font-weight="700">{format_number(c["prs"])}</text>')
         if c.get("stars"):
-            parts.append(f'<g transform="translate({WIDTH-PAD-62},{cy-7:.1f}) scale(0.85)" fill="{accent2}">{STAR_ICON}</g>')
-            parts.append(f'<text x="{WIDTH-PAD}" y="{cy+4:.1f}" text-anchor="end" class="sub" {FONT} font-size="11">{format_number(c["stars"])}</text>')
+            parts.append(f'<g transform="translate({WIDTH-PAD-58},{cy-7:.1f}) scale(0.85)" fill="{accent2}">{STAR_ICON}</g>')
+            parts.append(f'<text x="{WIDTH-PAD-40}" y="{cy+4:.1f}" class="sub" {FONT} font-size="11">{format_number(c["stars"])}</text>')
 
     parts.append("</svg>")
     return "\n".join(parts)
