@@ -18,7 +18,7 @@
 <rect x="1" y="1" width="858" height="274" fill="none" class="border" stroke-width="1" stroke-opacity="0.25" rx="12"/>
 <text x="24" y="34" class="title" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700">Top Posts (by views)</text>
 <line x1="0" y1="46" x2="860" y2="46" class="border" stroke-width="1" stroke-opacity="0.15"/>
-<text x="24" y="84.0" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#FFB347">#1</text>
+<text x="24" y="84.0" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#8B0000">#1</text>
 <text x="52" y="84.0" class="row-title" font-family="'JetBrains Mono', monospace" font-size="12">KT_AICE_BASIC</text>
 <rect x="284" y="74.0" width="436.0" height="12" rx="3" fill="#FF4500" opacity="0.55"/>
 <text x="836" y="84.0" text-anchor="end" class="row-meta" font-family="'JetBrains Mono', monospace" font-size="11">319 views · 0♥</text>
