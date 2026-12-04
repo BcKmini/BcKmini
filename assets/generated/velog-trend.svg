@@ -15,10 +15,10 @@
 <rect class="bg" width="860" height="220" rx="12"/>
 <rect x="1" y="1" width="858" height="218" fill="none" class="border" stroke-width="1" stroke-opacity="0.25" rx="12"/>
 <text x="24" y="30" class="title" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700">Total Views — Last 30d</text>
-<path d="M 50.0 184.0 L 77.1 177.6 L 104.2 175.6 L 131.3 164.1 L 158.4 158.8 L 185.5 156.7 L 212.6 155.4 L 239.7 152.0 L 266.8 147.7 L 293.9 131.2 L 321.0 123.1 L 348.1 119.7 L 375.2 116.4 L 402.3 113.7 L 429.4 108.6 L 456.6 107.3 L 483.7 103.6 L 510.8 100.6 L 537.9 97.9 L 565.0 94.8 L 592.1 91.1 L 619.2 86.1 L 646.3 81.4 L 673.4 76.0 L 700.5 72.0 L 727.6 66.9 L 754.7 63.6 L 781.8 56.5 L 808.9 49.4 L 836.0 40.0 L 836.0 184.0 L 50.0 184.0 Z" fill="#FF4500" opacity="0.12"/>
-<path d="M 50.0 184.0 L 77.1 177.6 L 104.2 175.6 L 131.3 164.1 L 158.4 158.8 L 185.5 156.7 L 212.6 155.4 L 239.7 152.0 L 266.8 147.7 L 293.9 131.2 L 321.0 123.1 L 348.1 119.7 L 375.2 116.4 L 402.3 113.7 L 429.4 108.6 L 456.6 107.3 L 483.7 103.6 L 510.8 100.6 L 537.9 97.9 L 565.0 94.8 L 592.1 91.1 L 619.2 86.1 L 646.3 81.4 L 673.4 76.0 L 700.5 72.0 L 727.6 66.9 L 754.7 63.6 L 781.8 56.5 L 808.9 49.4 L 836.0 40.0" fill="none" stroke="#FF4500" stroke-width="2"/>
+<path d="M 50.0 184.0 L 77.1 181.9 L 104.2 170.1 L 131.3 164.5 L 158.4 162.4 L 185.5 161.0 L 212.6 157.6 L 239.7 153.0 L 266.8 136.0 L 293.9 127.7 L 321.0 124.2 L 348.1 120.7 L 375.2 117.9 L 402.3 112.7 L 429.4 111.3 L 456.6 107.5 L 483.7 104.3 L 510.8 101.6 L 537.9 98.4 L 565.0 94.6 L 592.1 89.4 L 619.2 84.5 L 646.3 79.0 L 673.4 74.8 L 700.5 69.6 L 727.6 66.1 L 754.7 58.8 L 781.8 51.5 L 808.9 41.7 L 836.0 40.0 L 836.0 184.0 L 50.0 184.0 Z" fill="#FF4500" opacity="0.12"/>
+<path d="M 50.0 184.0 L 77.1 181.9 L 104.2 170.1 L 131.3 164.5 L 158.4 162.4 L 185.5 161.0 L 212.6 157.6 L 239.7 153.0 L 266.8 136.0 L 293.9 127.7 L 321.0 124.2 L 348.1 120.7 L 375.2 117.9 L 402.3 112.7 L 429.4 111.3 L 456.6 107.5 L 483.7 104.3 L 510.8 101.6 L 537.9 98.4 L 565.0 94.6 L 592.1 89.4 L 619.2 84.5 L 646.3 79.0 L 673.4 74.8 L 700.5 69.6 L 727.6 66.1 L 754.7 58.8 L 781.8 51.5 L 808.9 41.7 L 836.0 40.0" fill="none" stroke="#FF4500" stroke-width="2"/>
 <circle cx="836.0" cy="40.0" r="4" fill="#FF4500"/>
-<text x="50" y="208" class="axis" font-family="'JetBrains Mono', monospace" font-size="10">2026-11-04</text>
-<text x="836" y="208" text-anchor="end" class="axis" font-family="'JetBrains Mono', monospace" font-size="10">2026-12-03</text>
+<text x="50" y="208" class="axis" font-family="'JetBrains Mono', monospace" font-size="10">2026-11-05</text>
+<text x="836" y="208" text-anchor="end" class="axis" font-family="'JetBrains Mono', monospace" font-size="10">2026-12-04</text>
 <text x="836" y="42" text-anchor="end" class="sub" font-family="'JetBrains Mono', monospace" font-size="11">6.4k</text>
 </svg>
