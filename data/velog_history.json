@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-22",
-    "total_views": 5692,
-    "total_likes": 7,
-    "total_posts": 124
-  },
-  {
     "date": "2026-09-23",
     "total_views": 5699,
     "total_likes": 7,
@@ -535,6 +529,12 @@
   },
   {
     "date": "2026-12-20",
+    "total_views": 6720,
+    "total_likes": 7,
+    "total_posts": 116
+  },
+  {
+    "date": "2026-12-21",
     "total_views": 6720,
     "total_likes": 7,
     "total_posts": 116
